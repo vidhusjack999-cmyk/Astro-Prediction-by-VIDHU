@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://astro-prediction-by-vidhu.vidhusjack999.workers.dev/sitemap.xml
