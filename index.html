@@ -13,6 +13,7 @@
 <meta property="og:description" content="Free online birth chart (Jathagam / Kundali) and horoscope matching, free consultation, and an AI-assisted Vedic horoscope prediction report for ₹99.">
 <meta property="og:url" content="https://astro-prediction-by-vidhu.vidhusjack999.workers.dev/">
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebSite", "name": "Vidhu Astro Prediction", "url": "https://astro-prediction-by-vidhu.vidhusjack999.workers.dev/", "description": "Free online birth chart (Jathagam / Kundali) and horoscope matching, free consultation, and an AI-assisted Vedic horoscope prediction report for ₹99."}</script>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400&family=Noto+Serif+Tamil:wght@400;700&display=swap" rel="stylesheet">
 <style>
   * { margin:0; padding:0; box-sizing:border-box; }
   body { font-family:Georgia,serif; background:#fffcef; color:#555; min-height:100vh; display:flex; flex-direction:column; }
@@ -52,6 +53,8 @@
   .om { color:#fbe9a6; margin-bottom:18px; font-size:15px; }
   .info { width:100%; max-width:720px; margin:0 auto; padding:36px 20px 0; line-height:1.7; text-align:center; }
   .info h2 { margin-top:0; }
+  /* About astrologer text: left-aligned, continuous and italic */
+  #about p:not(.about-tagline) { text-align:left; font-style:italic; }
   #request { padding-top:36px; }
   #contact { padding-top:36px; }
   main { padding-top:30px; padding-bottom:10px; }
@@ -64,6 +67,65 @@
   details { text-align:left; background:#fff; border:1px solid #e6d89c; border-radius:8px; padding:12px; margin-bottom:10px; }
   summary { cursor:pointer; color:#0a4521; font-weight:bold; }
   textarea { width:100%; padding:10px; border:1px solid #cfc18a; border-radius:6px; font:14px Georgia,serif; }
+
+  /* Personal philosophy section: editorial, warm, and human-led */
+  .philosophy { max-width:1072px; margin:0 auto; padding:54px 20px 58px; }
+  .philosophy-intro { display:grid; grid-template-columns:1.05fr .95fr; gap:34px; align-items:center; }
+  .philosophy-copy { text-align:left; }
+  .eyebrow { color:#98751d; text-transform:uppercase; letter-spacing:2px; font:600 11px Arial,sans-serif; margin-bottom:14px; }
+  .philosophy h2 { font-size:clamp(25px,4vw,34px); line-height:1.25; margin:0 0 18px; }
+  .philosophy p { font-size:16px; line-height:1.8; margin:0 0 14px; }
+  .philosophy-photo { min-height:310px; border-radius:3px 34px 3px 34px; overflow:hidden; position:relative; background:#e8dfc9; }
+  .philosophy-photo img { width:100%; height:100%; min-height:310px; object-fit:cover; display:block; }
+  .philosophy-photo:after { content:""; position:absolute; inset:0; border:1px solid #d9b744; pointer-events:none; }
+  .philosophy-note { margin:42px 0 38px; padding:26px 30px; border-left:3px solid #b89538; background:#f7f2e4; }
+  .philosophy-note p { font-size:clamp(18px,2.5vw,23px); line-height:1.6; color:#174426; font-style:italic; margin:0; }
+  .life-pillars { display:grid; grid-template-columns:repeat(4,minmax(0,1fr)); gap:22px; margin-top:28px; }
+  .pillar { text-align:left; border-top:1px solid #d9c98d; padding-top:16px; }
+  .pillar-visual { height:125px; display:flex; align-items:center; justify-content:center; margin-bottom:15px; border-radius:2px 18px 2px 18px; border:1px solid #e2d6b2; font-size:42px; color:#31583c; background:linear-gradient(135deg,#f3e8c9,#e4eadb); }
+  .pillar ul { padding-left:17px; margin:10px 0 0; font:15px/1.8 Georgia,serif; }
+  .pillar li { margin-bottom:4px; }
+  .philosophy-subhead { color:#0a4521; font:600 20px Georgia,serif; margin:28px 0 12px; }
+  .philosophy-points { padding-left:20px; margin:0 0 20px; font-size:16px; line-height:1.8; }
+  .philosophy-points li { margin-bottom:6px; }
+  .pillar h3 { color:#0a4521; font:600 17px Georgia,serif; margin:0 0 9px; }
+  .pillar p { font-size:15px; line-height:1.8; margin:0; }
+  .philosophy-end { text-align:center; max-width:760px; margin:40px auto 0; }
+  .philosophy-end .motto { color:#0a4521; font-size:clamp(19px,3vw,25px); line-height:1.5; font-weight:bold; }
+  .philosophy-end .small-motto { color:#8a6400; font-size:12px; letter-spacing:1.3px; text-transform:uppercase; margin-top:16px; }
+  @media (max-width:760px) {
+    .philosophy-intro { grid-template-columns:1fr; gap:22px; }
+    .philosophy-photo, .philosophy-photo img { min-height:230px; }
+    .life-pillars { grid-template-columns:repeat(2,minmax(0,1fr)); gap:24px 16px; }
+    .pillar-visual { height:110px; }
+  }
+  @media (max-width:420px) {
+    .life-pillars { grid-template-columns:1fr; }
+    .pillar { display:grid; grid-template-columns:100px 1fr; column-gap:14px; }
+    .pillar-visual { grid-row:span 2; width:100px; height:100px; margin:0; }
+  }
+
+.philosophy-caution{padding:14px 18px;border-left:3px solid #a68a36;background:#f4efdf;color:#415344;font-size:.95rem;margin:20px 0 30px}
+
+  /* Typography and alignment fixes */
+  body { font-family:"Noto Serif","Noto Serif Tamil",Georgia,serif; font-size:16px; line-height:1.75; color:#3f473f; }
+  input, select, textarea, button, .btn, .eyebrow { font-family:inherit; }
+  h1,h2,h3 { font-family:inherit; line-height:1.35; text-wrap:balance; }
+  .info, .philosophy, #request, #contact { max-width:760px; margin-inline:auto; padding-inline:20px; }
+  .info, #contact { text-align:left; }
+  .info>h2, #request h2, #contact h2 { text-align:left; font-size:24px; margin:0 0 14px; }
+  .info p { margin-bottom:14px; }
+  #about p+h2 { margin-top:32px; }
+  #about p:not(.about-tagline) { font-style:normal; }
+  .philosophy p, .philosophy-points, .pillar p, .pillar ul, .card p { font-family:inherit; font-size:16px; line-height:1.75; }
+  .philosophy h2 { font-size:clamp(25px,4vw,32px); }
+  .philosophy-intro { grid-template-columns:1fr; }
+  .philosophy-photo, .philosophy-photo>div { min-height:200px !important; }
+  .philosophy-subhead { font-family:inherit; font-size:21px; margin-top:36px; }
+  .life-pillars { grid-template-columns:repeat(2,minmax(0,1fr)); }
+  .tags { justify-content:flex-start; }
+  table { text-align:left; }
+  @media (max-width:520px) { .life-pillars { grid-template-columns:1fr; } .pillar { display:block; } .pillar-visual { width:auto; margin-bottom:12px; } }
 </style>
 </head>
 <body>
@@ -84,8 +146,96 @@
     <h2>Online horoscope and Kundali generation</h2>
     <p>Request your birth chart (Jathagam or Kundali), horoscope matching, or an AI-assisted Vedic astrology prediction online.</p>
     <h2>About your astrologer</h2>
-    <p>Vanakkam. I am Vidyalakshmi Raghuraman. Astrology runs in my family: my grandfather was an astrologer, and so is my Periyappa. I carry that tradition forward with careful calculation and honest guidance.</p>
+    <p>Vanakkam. I am Vidyalakshmi Raghuraman, a third-generation astrologer carrying forward my family’s traditional wisdom while embracing the realities of modern life.</p>
+    <p>My approach combines careful astrological analysis with practical, thoughtful guidance for today’s world. I believe astrology should not simply describe possibilities or create fear, but help people understand their circumstances, explore solutions, and make informed choices.</p>
+    <p>Whether it is career, marriage, relationships, health or life’s challenges, my aim is to connect traditional astrological insights with modern realities and offer meaningful guidance that people can apply in their everyday lives.</p>
+    <p class="about-tagline"><strong>Ancient Wisdom · Modern Perspective · Practical Guidance</strong></p>
   </section>
+
+  <section class="philosophy" id="life-philosophy">
+    <div class="philosophy-intro">
+      <div class="philosophy-copy">
+        <div class="eyebrow">Ancient wisdom · Modern life</div>
+        <h2>Your stars may guide you.<br>Your choices shape your life.</h2>
+        <p>Astrology is an ancient tradition that can offer a language for reflecting on life's patterns, possibilities and challenges. The planets continue their movements, but the world we live in has changed enormously from our grandparents' time.</p>
+        <p>Today, life moves at a breathtaking speed. We expect quick results, instant answers, success without delay and certainty about the future. This constant hurry can bring comparison, pressure, fear and the feeling that we are falling behind.</p>
+        <p>Yet life cannot always be rushed. Learning takes time. Healing takes time. Trust and a lasting relationship take time. Astrology should help us pause and reflect—not make us afraid, impatient or unwilling to accept life's natural pace.</p>
+      </div>
+      <div class="philosophy-photo" role="img" aria-label="A calm, warm-toned landscape representing reflection and possibility">
+        <div style="height:100%;min-height:310px;background:linear-gradient(180deg,#d9e2d1 0%,#e9d9ae 58%,#9aab86 59%,#526c4d 100%);display:flex;align-items:flex-end;justify-content:center;padding:25px;color:#fff8dc;font:italic 19px Georgia,serif;text-shadow:0 1px 4px #243b25">A little patience can change the view.</div>
+      </div>
+    </div>
+
+    <div class="philosophy-note"><p>“A horoscope may show a path, but you still have to walk it. Use astrology for guidance, not for fear.”</p></div>
+
+    <h3 class="philosophy-subhead">Astrology and real life</h3>
+    <p>Astrology has a long cultural and spiritual history, and many people find meaning in its symbols. But a chart is not the whole of a person or the final verdict on their future. Life is also shaped by upbringing, education, opportunities, society, health, relationships and the decisions we make every day.</p>
+    <ul class="philosophy-points">
+      <li>A chart may invite reflection on strengths, tendencies and challenges; it should never reduce a person to one placement or prediction.</li>
+      <li>The same pattern can express itself differently depending on the era, environment, available opportunities and personal effort.</li>
+      <li>Use tradition thoughtfully, alongside practical knowledge, lived experience and professional advice where appropriate.</li>
+      <li>Keep room for hope, change, learning and the unexpected possibilities life can bring.</li>
+    </ul>
+
+    <h3 class="philosophy-subhead">Same chart, different life</h3>
+    <p>Take Karka Lagna, with Saturn and Mercury in Dhanu, the 6th house. In a traditional interpretation, this combination may be associated with service, problem solving, patience, discipline and facing challenges. The expression of those themes can change across generations.</p>
+    <ul class="philosophy-points">
+      <li>In an earlier village setting, the person might have kept accounts, organised work or helped settle disputes.</li>
+      <li>In another generation, the same qualities might have led to a government or administrative role.</li>
+      <li>Today, those themes could find expression in research, data, law, software, AI, healthcare operations or entrepreneurship.</li>
+      <li>The symbolic nature may feel familiar, while the actual career path depends on education, skills, access and the person's choices.</li>
+    </ul>
+
+    <h3 class="philosophy-subhead">Marriage then and now: matching, choice and acceptance</h3>
+    <p>Marriage is not only about finding a matching chart. It is about two real people learning to share a life. Earlier generations often had fewer choices and less financial or social support—especially for women. A lower divorce rate did not always mean every marriage was happy, safe or equal.</p>
+    <p>Today, many people expect partnership, respect, emotional connection and equality. That is not a rejection of tradition; it is also a response to changing lives and a growing understanding of what a healthy relationship needs.</p>
+    <ul class="philosophy-points">
+      <li>Horoscope matching can be one traditional consideration, but it cannot replace knowing a person's character, values and behaviour.</li>
+      <li>Tradition also recognises forms of marriage such as Gandharva marriage and Swayamvara, where personal choice and mutual attraction had a place.</li>
+      <li>Elders and Gurus can offer wisdom and guidance, while the people entering the relationship should have a voice and make an informed choice.</li>
+      <li>Acceptance means seeing one another honestly—including differences, imperfections, family backgrounds and changing circumstances.</li>
+      <li>Love grows through communication, patience, adjustment, shared responsibility, boundaries, respect and commitment over time.</li>
+      <li>No chart should be used to frighten someone into a marriage, keep them in a harmful situation or deny them dignity and choice.</li>
+    </ul>
+
+    <h3 class="philosophy-subhead">A modern way to interpret tradition</h3>
+    <p>For meaningful guidance, a horoscope should not be viewed in isolation. Traditional symbolism can be a starting point for reflection, but practical advice should also understand the person and the world they live in.</p>
+    <ul class="philosophy-points">
+      <li><strong>Traditional symbolism:</strong> Explain the classical meaning of planets, houses, combinations and Dasa–Bhukti periods clearly, without turning every interpretation into a fixed verdict.</li>
+      <li><strong>Social and historical context:</strong> Consider how education, gender roles, family expectations, technology and opportunities have changed over time.</li>
+      <li><strong>Individual circumstances:</strong> Understand the person's age, interests, education, experience, relationships, responsibilities and present challenges.</li>
+      <li><strong>Modern opportunities and evidence:</strong> Bring in relevant real-world information—career options, skill requirements, relationship wellbeing and professional advice—where it matters.</li>
+      <li><strong>Practical action:</strong> Offer constructive steps, choices and alternatives. Guidance should empower people to act, not leave them waiting helplessly for a favourable period.</li>
+    </ul>
+    <p class="philosophy-caution">Traditional astrological interpretations, modern evidence and practical suggestions are different kinds of guidance. They should be presented honestly and not confused with one another.</p>
+
+    <h3 class="philosophy-subhead">What can we do?</h3>
+    <ul class="philosophy-points">
+      <li><strong>Career:</strong> Discover what interests you, keep learning, build practical skills, accept setbacks and try again. A new world creates new doors.</li>
+      <li><strong>Marriage:</strong> Speak openly, listen with care, respect differences, accept each other as real people and keep promises through everyday actions.</li>
+      <li><strong>Health:</strong> Build small consistent habits, take rest seriously and seek qualified medical help when you need it. Astrology is not a substitute for healthcare.</li>
+      <li><strong>Hard times:</strong> Ask for help, lean on trusted people, take one manageable step at a time and allow yourself to begin again.</li>
+      <li><strong>Life in general:</strong> Do not compare your timeline with someone else's. Some things take longer, and a slower path can still be meaningful.</li>
+      <li><strong>Acceptance:</strong> Accept what is beyond your control, but do not confuse acceptance with giving up. Change what you can, seek support and make choices that protect your dignity and wellbeing.</li>
+    </ul>
+
+    <h3 class="philosophy-subhead">Four pillars of a fulfilling life</h3>
+    <div class="life-pillars">
+      <article class="pillar"><div class="pillar-visual" aria-hidden="true">☀</div><h3>Good Life</h3><p>A fulfilling life is more than status or speed. It can include:</p><ul><li>Purpose and inner peace</li><li>Meaningful experiences and close relationships</li><li>Financial stability and responsible choices</li><li>Time for joy, rest and personal freedom</li></ul></article>
+      <article class="pillar"><div class="pillar-visual" aria-hidden="true">🌿</div><h3>Good Health</h3><p>Health is cared for through everyday choices and timely support:</p><ul><li>Balanced routines, movement and rest</li><li>Mindful habits and emotional wellbeing</li><li>Listening to your body without ignoring symptoms</li><li>Seeking medical guidance when needed</li></ul></article>
+      <article class="pillar"><div class="pillar-visual" aria-hidden="true">♡</div><h3>Happy Marriage</h3><p>A relationship is built by two people, day after day:</p><ul><li>Love, respect and honest communication</li><li>Acceptance without losing self-respect</li><li>Patience, adjustment and shared responsibility</li><li>Trust, commitment and choosing each other</li></ul></article>
+      <article class="pillar"><div class="pillar-visual" aria-hidden="true">✦</div><h3>Good Career</h3><p>A meaningful career grows with curiosity and effort:</p><ul><li>Passion, purpose and willingness to learn</li><li>Skills, practice and perseverance</li><li>Adaptability as the world and work change</li><li>Confidence to explore new paths</li></ul></article>
+    </div>
+
+    <h3 class="philosophy-subhead">My message</h3>
+    <p>A horoscope may show a path, but you still have to walk it. Love, passion, effort, acceptance and commitment can change how your life unfolds. Use astrology for guidance, not for fear. Let it encourage reflection—not take away your freedom to choose, grow or start again.</p>
+    <div class="philosophy-end">
+      <p class="motto">Never give up on what you love.</p>
+      <p>If something truly matters to you, hold on to it with sincerity. Do not leave it halfway just because the road becomes difficult. Give it your best effort, every day. You may stumble, pause, rest and begin again. The path may be slow, but your effort is your own.</p>
+      <p class="small-motto">Love fully · Work sincerely · Keep going</p>
+    </div>
+  </section>
+
   <main id="services">
     <article class="card">
       <div class="icon" aria-hidden="true">🪷</div>
